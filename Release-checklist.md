@@ -4,5 +4,5 @@
 * Make sure help text in `README.md` is up-to-date
 * Create a *signed tag* and push to GitHub
 * Create a GitHub release and populate the release notes section with what went into `CHANGELOG` earlier
-* Publish package update to PyPI (https://packaging.python.org/tutorials/packaging-projects/)
+* [Publish package update](https://packaging.python.org/tutorials/packaging-projects/) to PyPI
 * Update `url` and `sha256` in [homebrew-imgp]( https://github.com/jarun/homebrew-imgp/blob/master/imgp.rb)
